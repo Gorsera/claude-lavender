@@ -1,0 +1,12 @@
+{
+  "name": "lavender",
+  "description": "A minimalist lavender theme for Claude Code",
+  "owner": { "name": "Gorsera" },
+  "plugins": [
+    {
+      "name": "lavender",
+      "source": "./",
+      "description": "A minimalist lavender theme for Claude Code"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "lavender",
+  "version": "1.0.0",
+  "description": "A minimalist lavender theme for Claude Code: soft lavender sprigs by day, the same pattern on a dim violet background at night.",
+  "author": { "name": "Gorsera" },
+  "repository": "https://github.com/Gorsera/claude-lavender"
+}
